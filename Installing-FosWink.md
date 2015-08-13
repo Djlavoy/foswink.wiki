@@ -22,3 +22,7 @@ python main.py
 ```bash
 [foswink]: 
 ```
+5) If you get a error on start saying figlet command not found simply install it 
+```bash
+$ apt-get install figlet
+```

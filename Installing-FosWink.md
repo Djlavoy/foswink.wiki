@@ -1,5 +1,3 @@
-# Installing Fosink
-
 1) Clone Foswink Repo
 <br>
 **SSH Clone**
